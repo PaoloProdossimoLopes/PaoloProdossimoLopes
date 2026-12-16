@@ -1,0 +1,14 @@
+name: Swift Package CI
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v7
+      - run: swift test
